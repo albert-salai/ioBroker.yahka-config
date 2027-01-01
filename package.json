@@ -17,7 +17,7 @@
 		"node": ">= 24"
 	},
 	"dependencies": {
-		"@iobroker/adapter-core": "^3.4.3",
+		"@iobroker/adapter-core": "^3.5.0",
 		"deep-diff": "^1.0.2",
 		"mqtt": "^5.16.1",
 		"sprintf-js": "^1.1.3"
